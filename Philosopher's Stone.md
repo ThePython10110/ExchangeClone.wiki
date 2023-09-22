@@ -62,6 +62,7 @@ Logs and leaves can also be transmuted in alphabetical order (sneak reverses it)
 
 #### Minetest Game:
 | Original node | Right-click | Sneak-right-click (empty = same)|
+| --- | --- | --- |
 | (Desert) Stone | (Desert) Cobblestone | (Dry) Dirt With (Dry) Grass |
 | (Desert) Cobblestone | (Desert) Stone | (Dry) Dirt With (Dry) Grass |
 | Any kind of (Dry) Dirt | (Desert) Sand | (Desert) Cobblestone |

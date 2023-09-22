@@ -4,6 +4,7 @@ Energy Collectors take sunlight and add it to your personal energy (or an Exchan
 Putting an Exchange Orb into an energy collector means that energy will be stored in the orb instead of being added to your personal energy.
 
 | Collector | Energy/second | Energy Value |
+| --- | --- | --- |
 | MK1 | 4 | 23901 |
 | MK2 | 12 | 73239 |
 | MK3 | 40 | 221253 |
