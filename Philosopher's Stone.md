@@ -7,9 +7,8 @@ The Philosopher's Stone allows you to transmute nearby nodes into other nodes by
 
 ### What can be transmuted?
 
-<details><summary></summary>
-
 <details><summary><b>MineClone2</b></summary>
+
 | Original node | Right-click | Sneak-right-click (empty = same)|
 | --- | --- | --- |
 | Stone | Cobblestone | Dirt With Grass |
@@ -63,6 +62,7 @@ Logs and leaves can also be transmuted in alphabetical order (sneak reverses it)
 </details>
 
 <details><summary><b>Minetest Game</b></summary>
+
 | Original node | Right-click | Sneak-right-click (empty = same)|
 | --- | --- | --- |
 | (Desert) Stone | (Desert) Cobblestone | (Dry) Dirt With (Dry) Grass |
@@ -93,7 +93,6 @@ Bush stems/leaves are the same:
 * Pine
 * Back to Acacia
 
-</details>
 </details>
 
 ### Transmuting resources
