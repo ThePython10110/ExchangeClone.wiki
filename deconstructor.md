@@ -1,0 +1,2 @@
+# Deconstructor
+The Deconstructor (formerly "Element Deconstructor") allows you to convert items into energy. Simply place an Exchange Orb in the "Orb" slot and items in the "Fuel" slot. The items will be converted to energy and the energy put into the orb. The only real reason to use a Deconstructor instead of a Transmutation Table(t) is the fact that you can use hoppers to insert items into them.

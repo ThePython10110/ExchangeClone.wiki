@@ -1,0 +1,2 @@
+# Alchemical Tome
+The Alchemical Tome is the most expensive item in ExchangeClone, because of the two fully charged Exchange Orbs. Putting an Alchemical Tome into a Transmutation Table(t) will teach it *all* items with energy. The Tome will not be converted to energy and will permanently disappear.

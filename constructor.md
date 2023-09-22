@@ -1,0 +1,2 @@
+# Constructor
+The Constructor (formerly "Element Constructor") allows you to duplicate items using energy. Simply place an Exchange Orb in the "Orb" slot and an item in the "Source" slot. Items will be created from the energy in the Orb and put into the "Output" slot. The only real reason to use a Constructor instead of a Transmutation Table(t) is the fact that you can use hoppers to get items out.
