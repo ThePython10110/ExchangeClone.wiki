@@ -95,12 +95,15 @@ Bush stems/leaves are the same:
 
 </details>
 
+![Screenshot](images/philosophers_stone_transmutation.png)
+
 ### Transmuting resources
 The Philosopher's Stone can also transmute resources by crafting. Just put the resources in the crafting area with the Philosopher's Stone. All recipes here are shapeless. The Philosopher's Stone should never be consumed by any crafting recipe (if it is, it's a bug).
 
 #### Crafting recipes
 
 <details><summary></summary>
+
 4 charcoal lumps (MCL only) <-> 1 coal lump
 
 4 coal lumps <-> 1 alchemical coal
@@ -138,6 +141,8 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 2 lapis lazuli -> 27 redstone dust (MCL)
 
 </details>
+
+![Screenshot](images/philosophers_stone_crafting.png)
 
 ## Other functions:
 In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves).

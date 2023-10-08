@@ -47,3 +47,5 @@ The Red Katar is a combination of the Red Matter Sword, Axe, Hoe, and Shears. Th
 
 ### Red Morningstar
 A combination of the Red Matter Shovel, Pickaxe, and Hammer. Sneak-right-clicking while pointed at a node or right-clicking while not pointed at a node will perform the shovel AND hammer abilities (breaking all cracky/pickaxey/crumbly/shovely nodes in range). If you right-click while pointed at a node, the pickaxe ability will be used (so it will mine an ore or place a torch). If you sneak-right-click while not pointed at a node, it will change the range between 1x1, 3x3, 3x1 tall, 3x1 wide, and 3x1 long. Confusing.
+
+![Screenshot](images/dm_rm_tools.png)
