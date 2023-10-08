@@ -3,4 +3,4 @@ The [Exchange Orb](Exchange-Orb) is an item that stores up to 51,200,000 energy.
 
 Energy can be inserted into orbs using the [Transmutation Table(t)](Transmutation-Table)'s "Charge" slot, using a [Deconstructor](Deconstructor), or by putting an Orb into an [Energy Collector](Energy-Collector). Orbs can also be used in [Constructors](Constructor).
 
-!(Screenshot)[images/exchange_orb.png]
+![Screenshot](images/exchange_orb.png)

@@ -4,4 +4,4 @@ Before the [Transmutation Table](Transmutation-Table), the only way of storing o
 
 Now, [tool abilities](Tools) use a player's personal energy. The PESA is deprecated and will be removed in a future release. When this happens, any [orb](Exchange-Orb) stored in the PESA will be **permenantly** lost.
 
-!(Screenshot)[images/pesa.png]
+![Screenshot](images/pesa.png)
