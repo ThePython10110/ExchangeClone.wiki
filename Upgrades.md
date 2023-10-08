@@ -20,3 +20,7 @@ The Upgrader (made with Dark Matter Blocks, Red Matter Blocks, and tuff) is used
 NOTE: Currently, tool abilities ignore enchantments. This may be changed in a future update.
 
 ANOTHER NOTE: Upgrades cannot be removed in any way (although, for example, you could replace Thorns III with Thorns I if for some reason you wanted that) and do not increase the energy value of the tool. This also might change.
+
+![Screenshot](images/upgrades.png)
+![Screenshot](images/upgrade_recipe.png)
+![Screenshot](images/upgrader_gui.png)

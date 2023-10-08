@@ -12,3 +12,6 @@ To unlearn an item (remove it from the Table(t)), put it into the "unlearn" slot
 An [Exchange Orb](Exchange-Orb) can be instantly charged with energy by putting it in the "Charge" slot.
 
  Putting an [Alchemical Tome](Alchemical-Tome) into a Transmutation Table(t) will learn *all* items with energy. The Tome will not be converted to energy and will permanently disappear.
+
+ ![Screenshot](images/transmutation_table_t.png)
+ ![Screenshot](images/transmutation_gui.png)
