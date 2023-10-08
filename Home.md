@@ -17,7 +17,7 @@ ExchangeClone started out as a fork of [Element Exchange](https://content.minete
 * [Exchange Orb](Exchange-Orb)
 * [Deconstructor](Deconstructor)
 * [Constructor](Constructor)
-* [Energy Collector](Energy-Collector)s
+* [Energy Collectors](Energy-Collector)
 * [Upgraded Fuels](Fuels)
 * [Dark Matter and Red Matter](Matter)
 * [Dark and Red Matter Tools](Tools)
