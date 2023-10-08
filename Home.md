@@ -1,6 +1,9 @@
 # Welcome to the ExchangeClone wiki!
 This is where you can find information on every feature in ExchangeClone (unless I forgot one).
 
+## NOTE:
+This wiki doesn't include most crafting recipes, since I don't want to have to take a hundred screenshots (plus, there's a crafting guide).
+
 ## Quick Start Guide
 1. Create a [Philosopher's Stone](Philosopher's-Stone), made with redstone and glowstone (MCL) or tin and obsidian (MTG) surrounding a diamond. 
 2. Using stone and obsidian, along with the [Philosopher's Stone](Philosopher's-Stone), craft a [Transmutation Table](Transmutation-Table) (the [Philosopher's Stone](Philosopher's-Stone) is not consumed in crafting)
