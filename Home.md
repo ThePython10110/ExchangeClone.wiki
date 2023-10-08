@@ -25,4 +25,4 @@ ExchangeClone started out as a fork of [Element Exchange](https://content.minete
 * [Dark and Red Matter Furnaces](Furnaces)
 * [PESA (deprecated)](PESA)
 
-!(Screenshot)[images/everything.png]
+![Screenshot](images/everything.png)
