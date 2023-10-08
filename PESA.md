@@ -1,5 +1,5 @@
 # PESA (deprecated)
 ## (Personal Energy Storage Accessor)
-Before the Transmutation Table, the only way of storing or moving energy was with Exchange Orbs. To be able to use Dark/Red Matter tool abillities, you would place an Exchange Orb with energy into the PESA. Tool abilities took energy from the Orb.
+Before the [Transmutation Table](Transmutation-Table), the only way of storing or transferring energy was with [Exchange Orbs](Exchange-Orb). To be able to use [Dark/Red Matter tool abillities](Tools), you would place an [Exchange Orb](Exchange-Orb) with energy into the PESA. Tool abilities took energy from the [Orb](Exchange-Orb).
 
-Now, tool abilities use energy stored directly with the player by using the Transmutation Table. The PESA is deprecated and will be removed in a future release. When this happens, any orb stored in a player's personal energy storage will be **permenantly** lost. If you have an Exchange Orb in your personal energy storage, **take it out** so it won't be lost.
+Now, [tool abilities](Tools) use energy stored directly with the player by using the [Transmutation Table](Transmutation-Table). The PESA is deprecated and will be removed in a future release. When this happens, any [orb](Exchange-Orb) stored in the PESA will be **permenantly** lost.

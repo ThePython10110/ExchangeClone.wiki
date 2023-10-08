@@ -1,13 +1,13 @@
 # Philosopher's Stone
-The Philosopher's stone is the first ExchangeClone item you will craft.
+The Philosopher's Stone is the first ExchangeClone item you will craft, since everything else requires it.
 
 (Note: Aux1 is 'E' by default)
 ## Transmutation
-The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different mods that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center. The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on.
+The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different mods that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center (if there is no pointed node, the center will be the node below the player's feet). The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on.
 
 ### What can be transmuted?
 
-<details><summary><b>MineClone2</b></summary>
+<details><summary><b>MineClone2/Mineclonia</b></summary>
 
 | Original node | Right-click | Sneak-right-click (empty = same)|
 | --- | --- | --- |
@@ -96,14 +96,14 @@ Bush stems/leaves are the same:
 </details>
 
 ### Transmuting resources
-The Philosopher's Stone can also transmute resources by crafting. Just put the resources in the crafting area with the Philosopher's Stone. All recipes here are shapeless. The Philosopher's Stone should NEVER be consumed by any crafting recipe (if it is, it's a bug).
+The Philosopher's Stone can also transmute resources by crafting. Just put the resources in the crafting area with the Philosopher's Stone. All recipes here are shapeless. The Philosopher's Stone should never be consumed by any crafting recipe (if it is, it's a bug).
 
 #### Crafting recipes
 
 <details><summary></summary>
-4 charcoal lumps (MineClone2 only) <-> 1 coal lump
+4 charcoal lumps (MCL only) <-> 1 coal lump
 
-4 coal lump <-> 1 alchemical coal
+4 coal lumps <-> 1 alchemical coal
 
 4 alchemical coal <-> 1 mobius fuel
 
@@ -111,9 +111,9 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 2 coal lumps <-> 1 iron/steel ingot
 
-2 iron ingots <-> 6 copper ingots (MineClone2)
+2 iron ingots <-> 6 copper ingots (MCL)
 
-3 copper ingots -> 1 iron ingot (MineClone2)
+3 copper ingots -> 1 iron ingot (MCL)
 
 4 copper ingots <-> 5 steel ingots (Minetest Game)
 
@@ -125,26 +125,19 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 2 emeralds/mese crystals <-> 1 diamond
 
-2 diamonds <-> 1 ancient debris (MineClone2)
+2 diamonds <-> 1 ancient debris (MCL)
 
-1 netherite scrap -> 2 diamonds (MineClone2)
+1 netherite scrap -> 2 diamonds (MCL)
 
-1 diamond block -> 1 netherite ingot (MineClone2)
+1 diamond block -> 1 netherite ingot (MCL)
 
-1 netherite ingot -> 9 diamonds (MineClone2)
+1 netherite ingot -> 9 diamonds (MCL)
 
-3 redstone blocks -> 2 lapis lazuli (MineClone2)
+3 redstone blocks -> 2 lapis lazuli (MCL)
 
-2 lapis lazuli -> 27 redstone dust (MineClone2)
+2 lapis lazuli -> 27 redstone dust (MCL)
 
 </details>
 
 ## Other functions:
-### Smelting
-Sneak-left-clicking with the Philosopher's Stone opens a formspec that allows for instant smelting. Just put smeltable items in the input slot and charcoal (MineClone2) or coal in the fuel slot, and it will be smelted. It's slightly less efficient then a regular furnace, smelting up to 7 items per coal/charcoal instead of 8.
-
-### Crafting
-In MineClone2, left-clicking will open a 3x3 crafting grid.
-
-### Enchanting
-In MineClone2, sneak-left-clicking will open an enchanting interface, identical to an enchanting table with 8 bookshelves.
+In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves).
