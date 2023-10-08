@@ -7,10 +7,10 @@ Putting a [Dark/Red Matter Furnace](Furnaces) next to an Energy Collector will f
 
 | Collector | Energy/second | Energy Value |
 | --- | --- | --- |
-| MK1 | 4 | 23901 |
-| MK2 | 12 | 73239 |
-| MK3 | 40 | 221253 |
-| MK4 | 160 | 665295 |
-| MK5 | 640 | 1997421 |
+| MK1 | 4 | 74499 |
+| MK2 | 12 | 237321 |
+| MK3 | 40 | 725787 |
+| MK4 | 160 | 2191185 |
+| MK5 | 640 | 6587379 |
 
 ![Screenshot](images/collectors.png)
