@@ -2,7 +2,7 @@
 This is where you can find information on every feature in ExchangeClone (unless I forgot one).
 
 ## NOTE:
-This wiki doesn't include most crafting recipes, since I don't want to have to take a hundred screenshots (plus, there's a crafting guide).
+This wiki doesn't include most crafting recipes, since there's a crafting guide and I don't want to have to take a billion screenshots.
 
 ## Quick Start Guide
 1. Create a [Philosopher's Stone](Philosopher's-Stone), made with redstone and glowstone (MCL) or tin and obsidian (MTG) surrounding a diamond. 
@@ -12,20 +12,23 @@ This wiki doesn't include most crafting recipes, since I don't want to have to t
 ## About ExchangeClone
 ExchangeClone started out as a fork of [Element Exchange](https://content.minetest.net/packages/enchant97/element_exchange/), a Minetest mod inspired by a MineCraft mod called [Equivalent Exchange](https://www.curseforge.com/minecraft/mc-mods/ee3). The main reason I wanted to fork Element Exchange was to add MineClone2 support and improve energy values (originally, diamond blocks were worth less than diamonds, meaning that you could duplicate energy incredibly easily). Now, ExchangeClone has tons of new features from Equivalent Exchange and ProjectE (a remake of Equivalent Exchange for newer MineCraft versions). I've also fixed bugs and improved existing features. At this point, probably around 95% of the code is my own.
 
+**Go to the "dev" branch in GitHub to see the most current (though incomplete) version!**
+
 ## ExchangeClone's Features:
+* [Energy](Energy)
 * [Philosopher's Stone](Philosopher's-Stone)
 * [Transmutation Table](Transmutation-Table)
-* [Energy](Energy)
 * [Alchemical Tome](Alchemical-Tome)
 * [Exchange Orb](Exchange-Orb)
-* [Deconstructor](Deconstructor)
-* [Constructor](Constructor)
+* [Deconstructor](Deconstructor) and [Constructor](Constructor)
 * [Energy Collectors](Energy-Collectors)
 * [Upgraded Fuels](Fuels)
 * [Dark Matter and Red Matter](Matter)
 * [Dark and Red Matter Tools](Tools)
 * [Dark and Red Matter Armor](Armor)
 * [Dark and Red Matter Furnaces](Furnaces)
+* [Covalence Dust](Covalence-Dust)
+* [Upgrades for DM/RM tools/armor](Upgrades) (MineClone)
 * [PESA (deprecated)](PESA)
 
 ![Screenshot](images/everything.png)

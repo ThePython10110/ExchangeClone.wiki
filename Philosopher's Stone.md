@@ -1,5 +1,5 @@
 # Philosopher's Stone
-The Philosopher's Stone is the first ExchangeClone item you will craft, since everything else requires it.
+The Philosopher's Stone is the first ExchangeClone item you will craft, since nearly everything else requires it.
 
 (Note: Aux1 is 'E' by default)
 ## Transmutation
@@ -122,6 +122,8 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 2 tin ingots <-> 3 copper ingots (Minetest Game)
 
+4 iron/steel ingots <-> 1 ender pearl (MCL)
+
 8 iron/steel ingots <-> 1 gold ingot
 
 2 gold ingots <-> 1 emerald/mese crystal
@@ -136,13 +138,15 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 1 netherite ingot -> 9 diamonds (MCL)
 
-3 redstone blocks -> 2 lapis lazuli (MCL)
+6 redstone dust <-> 1 glowstone dust
 
-2 lapis lazuli -> 27 redstone dust (MCL)
+2 glowstone dust <-> 1 lapis lazuli (MCL)
 
 </details>
 
 ![Screenshot](images/philosophers_stone_crafting.png)
 
 ## Other functions:
-In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves).
+Left clicking opens an interface for repairing tools and armor with [Covalence Dust](Covalence-Dust).
+
+In MineClone2/Mineclonia, sneak-left-clicking will open a 3x3 crafting grid, and aux1-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves). Left-clicking used to open the crafting grid, but I changed it to make it less weird for Minetest Game when I added [Covalence Dust](Covalence-Dust).
