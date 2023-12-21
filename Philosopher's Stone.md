@@ -2,6 +2,10 @@
 The Philosopher's Stone is the first ExchangeClone item you will craft, since nearly everything else requires it.
 
 (Note: Aux1 is 'E' by default)
+
+## Repairing
+Left-click (aux1+left-click in MCL) to open the Repairing menu. Here, you can use [Covalence Dust](Covalence-Dust) to repair items.
+
 ## Transmutation
 The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different mods that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center (if there is no pointed node, the center will be the node below the player's feet). The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on.
 

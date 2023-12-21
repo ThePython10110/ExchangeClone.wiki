@@ -9,6 +9,8 @@ To create an item from energy, select it on the right, then use the "+1", "+5", 
 
 To unlearn an item (remove it from the Table(t)), put it into the "unlearn" slot. This is (probably) useful for removing "unknown item"s from removed mods, but I haven't tested it with those, so it might just crash the game. Who knows.
 
+The amount of each item you can make is shown in the Table(t). For example, 150K means you can make 150,000 items.
+
 An [Exchange Orb](Exchange-Orb) can be instantly charged with energy by putting it in the "Charge" slot.
 
  Putting an [Alchemical Tome](Alchemical-Tome) into a Transmutation Table(t) will learn *all* items with energy. The Tome will not be converted to energy and will permanently disappear.

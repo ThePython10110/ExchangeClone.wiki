@@ -1,16 +1,16 @@
 # API
 
 You can add a custom energy value to any item by:
-* Adding it to `_exchangeclone_energy/energy_values.lua`
+* Adding it to `exchangeclone/energy_values.lua`
 * Adding it to the `exchangeclone.energy_values` table (in the format `<itemstring> = value`)
 * Setting `exchangeclone_custom_energy` in the item/node definition
 * Setting the metadata field `exchangeclone_energy_value` of an ItemStack.
 
 You can add an energy value for a group by adding `{<groupname>, <value>}` to `exchangeclone.group_values` or the Lua file mentioned above. Groups added later have a higher priority.
 
-The priority is: metadata > `exchangeclone_custom_energy` > Lua file/`exchangeclone.energy_values` > group values
+The priority is: metadata > `exchangeclone_custom_energy` > Lua file/`exchangeclone.energy_values` > group values > crafting recipes
 
-See `lib.lua` for a disorganized list of a ton of functions used in ExchangeClone with very minor documentation. It's basically everything that doesn't belong anywhere else.
+See `zzzz_exchangeclone_init/lib.lua` for a disorganized list of a ton of functions used in ExchangeClone with very minor documentation. It's basically everything that doesn't belong anywhere else.
 
 ### A few specific functions that are likely to be frequently used:
 
@@ -26,7 +26,7 @@ See `lib.lua` for a disorganized list of a ton of functions used in ExchangeClon
 
 `exchangeclone.get_orb_energy(inv, listname, index)`: Returns the amount of energy stored in an orb at a specific inventory position (nil if not orb). `listname` and `index` are `"main"` and `1` by default..
 
-`exchangeclone.get_orb_energy(inv, listname, index, amount)`: Sets the amount of energy stored in an orb at a specific inventory position. `listname` and `index` are `"main"` and `1` by default.
+`exchangeclone.set_orb_energy(inv, listname, index, amount)`: Sets the amount of energy stored in an orb at a specific inventory position. `listname` and `index` are `"main"` and `1` by default.
 
 There are several other functions that could be useful. I'm not going to compile a list at the moment, so search the ExchangeClone folder for `function exchangeclone.` to find them.
 

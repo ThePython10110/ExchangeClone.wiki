@@ -17,9 +17,9 @@ To craft them, make a Blank Upgrade out of copper and tuff (because I thought th
 
 The Upgrader (made with Dark Matter Blocks, Red Matter Blocks, and tuff) is used to apply upgrades to Dark and Red Matter Tools. Put an upgrade in the "Upgrade" slot and a tool or armor piece in the "Tool/Armor" slot. If the upgrade can be applied (and is not already), the upgraded tool will appear in the "Output" slot.
 
-NOTE: Currently, tool abilities ignore enchantments. This may be changed in a future update.
+NOTE: Currently, the sword/katar AOE ability ignores upgrades/enchantments. This probably won't change.
 
-ANOTHER NOTE: Upgrades cannot be removed in any way (although, for example, you could replace Thorns III with Thorns I if for some reason you wanted that) and do not increase the energy value of the tool. This also might change.
+ANOTHER NOTE: Upgrades cannot be removed in any way (although, for example, you could replace Thorns III with Thorns I if for some reason you wanted that) and do not increase the energy value of the tool. This might change.
 
 ![Screenshot](images/upgrades.png)
 ![Screenshot](images/upgrade_recipe.png)

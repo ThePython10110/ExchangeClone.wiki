@@ -2,7 +2,7 @@
 Dark and Red Matter tools are faster, unbreakable versions of ordinary tools. Additionally, each tool has at least one ability. Some abilities are free, while some cost some energy (taken from the user's personal energy). Special abilities that break blocks (as well as shearing) drop items directly on the player. Use aux1+right-click to increase the range of abilities and sneak+aux1+right-click to decrease it. Most abilities have cooldowns dependent on their range, mostly to limit lag caused by spamming them. In MineClone2 and Mineclonia, they cannot be destroyed by fire/lava, and can also be upgraded using Upgrades and an Upgrader.
 
 ### Swords:
-Right-clicking with a Dark or Red Matter Swords does a powerful AOE attack, hitting all nearby mobs/players within the radius. This costs 384 energy. With a Red Matter Sword, sneak+right-click allows you to change the mode between "Damage hostile mobs" and "Damage all mobs."
+Right-clicking with a Dark or Red Matter Swords does a powerful AOE attack, hitting all nearby mobs/players within the radius. This costs 384 energy. With a Red Matter Sword, sneak+right-click allows you to change the mode between "Damage hostile mobs" and "Damage all mobs." I couldn't find a way to make the AOE attack work with upgrades/enchantments, so Looting and Fire Aspect only work when swinging the sword normally.
 
 NOTE 1: Only MineClone's hostile mobs will be affected by "Damage hostile mobs" mode. To add other hostile mobs to the list, add the entity name to the `hostile_mobs` list near the top of `swords.lua`. You could also open an [GitHub issue](https://github.com/thepython10110/exchangeclone/issues) or pull request asking me to add the mob.
 
