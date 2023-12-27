@@ -26,6 +26,8 @@ ExchangeClone started out as a fork of [Element Exchange](https://content.minete
 * [Dark and Red Matter Tools](Tools)
 * [Dark and Red Matter Armor](Armor)
 * [Dark and Red Matter Furnaces](Furnaces)
+* [Upgrades](Upgrades)
+* [PESA (deprecated)](PESA)
 * [Covalence Dust](Covalence-Dust)
 * [Upgrades for DM/RM tools/armor](Upgrades) (MCL only)
 * Poorly-documented [API](API)
