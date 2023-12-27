@@ -3,9 +3,6 @@ The Philosopher's Stone is the first ExchangeClone item you will craft, since ne
 
 (Note: Aux1 is 'E' by default)
 
-## Repairing
-Left-click (aux1+left-click in MCL) to open the Repairing menu. Here, you can use [Covalence Dust](Covalence-Dust) to repair items.
-
 ## Transmutation
 The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different mods that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center (if there is no pointed node, the center will be the node below the player's feet). The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on.
 
@@ -104,9 +101,7 @@ Bush stems/leaves are the same:
 ### Transmuting resources
 The Philosopher's Stone can also transmute resources by crafting. Just put the resources in the crafting area with the Philosopher's Stone. All recipes here are shapeless. The Philosopher's Stone should never be consumed by any crafting recipe (if it is, it's a bug).
 
-#### Crafting recipes
-
-<details><summary></summary>
+<details><summary><h4>Crafting recipes</h4></summary>
 
 4 charcoal lumps (MCL only) <-> 1 coal lump
 
@@ -118,11 +113,7 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 2 coal lumps <-> 1 iron/steel ingot
 
-2 iron ingots <-> 6 copper ingots (MCL)
-
-3 copper ingots -> 1 iron ingot (MCL)
-
-4 copper ingots <-> 5 steel ingots (Minetest Game)
+2 iron/steel ingots <-> 2 copper ingots
 
 2 tin ingots <-> 3 copper ingots (Minetest Game)
 
@@ -151,6 +142,6 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 ![Screenshot](images/philosophers_stone_crafting.png)
 
 ## Other functions:
-Left clicking opens an interface for repairing tools and armor with [Covalence Dust](Covalence-Dust).
+Left clicking (aux1-left-clicking in MCL) opens an interface for repairing tools and armor with [Covalence Dust](Covalence-Dust).
 
-In MineClone2/Mineclonia, sneak-left-clicking will open a 3x3 crafting grid, and aux1-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves). Left-clicking used to open the crafting grid, but I changed it to make it less weird for Minetest Game when I added [Covalence Dust](Covalence-Dust).
+In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves). 

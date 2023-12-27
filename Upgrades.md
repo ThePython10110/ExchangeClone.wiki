@@ -19,8 +19,9 @@ The Upgrader (made with Dark Matter Blocks, Red Matter Blocks, and tuff) is used
 
 NOTE: Currently, the sword/katar AOE ability ignores upgrades/enchantments. This probably won't change.
 
-ANOTHER NOTE: Upgrades cannot be removed in any way (although, for example, you could replace Thorns III with Thorns I if for some reason you wanted that) and do not increase the energy value of the tool. This might change.
+ANOTHER NOTE: Upgrades cannot be removed in any way (although, for example, you could replace Thorns III with Thorns I or Thorns II if for some reason you wanted that). Upgrades also do not increase the energy value of the gear. At some point, I might change both of those things.
 
+WARNING: The following image contains a horse. Viewer discretion is advised.
 ![Screenshot](images/upgrades.png)
 ![Screenshot](images/upgrade_recipe.png)
 ![Screenshot](images/upgrader_gui.png)

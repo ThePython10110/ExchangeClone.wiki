@@ -12,11 +12,11 @@ Putting a [Dark/Red Matter Furnace](Furnaces) next to an Energy Collector will f
 | MK3 | 40 | 725,787 |
 | MK4 | 160 | 2,191,185 |
 | MK5 | 640 | 6,587,379 |
-| MK6 | 2560 | 19,775,961 |
-| MK7 | 10240 | 59,341,707 |
-| MK8 | 40960 | 178,038,945 |
-| MK9 | 168340| 534,130,659 |
-| MK10 | 655360 | 1,602,405,801 |
+| MK6 | 2,560 | 19,775,961 |
+| MK7 | 10,240 | 59,341,707 |
+| MK8 | 40,960 | 178,038,945 |
+| MK9 | 168,340| 534,130,659 |
+| MK10 | 655,360 | 1,602,405,801 |
 
 ![Screenshot](images/collectors.png)
 ![Screenshot](images/collector_gui.png)
