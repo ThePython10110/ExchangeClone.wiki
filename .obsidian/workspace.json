@@ -146,8 +146,18 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c8cd6061f5153c19",
+  "active": "f169d537656ec0a6",
   "lastOpenFiles": [
+    "Philosopher's-Stone.md",
+    "images/infinite_food.png",
+    "images/everything_old.png.png",
+    "images/energy_calculation_time.png",
+    "images/covalence_dust.png",
+    "images/covalence_2.png",
+    "images/covalence_1.png",
+    "images/alchemical_chests.png",
+    "Covalence Dust.md",
+    "Alchemical Chests.md",
     "PESA.md",
     "Home.md",
     "Energy.md",
@@ -158,26 +168,16 @@
     "Fuels.md",
     "Exchange Orb.md",
     "Alchemical Tome.md",
-    "Alchemical Chests.md",
     "Energy Collectors.md",
     "Exchange-Orb.md",
-    "Philosopher's-Stone.md",
     "Constructor.md",
     "Matter.md",
-    "Covalence Dust.md",
     "Armor.md",
     "Deconstructor.md",
     "Tools.md",
     "Transmutation Table.md",
-    "images/alchemical_chests.png",
-    "images/infinite_food.png",
-    "images/covalence_dust.png",
-    "images/covalence_2.png",
     "images/transmutation_table_tablet_tome.png",
-    "images/covalence_1.png",
     "images/everything.png",
-    "images/everything_old.png.png",
-    "transmutation-thingi.png.md",
-    "images/energy_calculation_time.png"
+    "transmutation-thingi.png.md"
   ]
 }
