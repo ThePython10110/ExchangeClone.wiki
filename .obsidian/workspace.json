@@ -11,12 +11,8 @@
             "id": "cfe42bd582d60f1c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "EMC.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -85,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "EMC.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "EMC.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -124,9 +118,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "EMC.md"
-              }
+              "state": {}
             }
           }
         ],
@@ -149,43 +141,43 @@
   },
   "active": "cfe42bd582d60f1c",
   "lastOpenFiles": [
-    "Philosopher's Stone.md",
-    "Upgrades.md",
-    "Tools.md",
+    "images/various_stones.png",
+    "images/upgrade_crafting.png",
+    "images/tools.png",
+    "images/talisman.png",
+    "images/phil_transmutation.png",
+    "images/klein_stars.png",
+    "images/goed_before.png",
+    "images/goed_after.png",
+    "images/everything_older.png.png",
+    "images/everything_old.png",
+    "images/armor.png",
+    "Various Stones.md",
     "Talisman of Repair.md",
     "Stars.md",
+    "Philosopher's Stone.md",
+    "Infinite Food.md",
+    "Gem of Eternal Density.md",
+    "EMC.md",
+    "Philosopher's-Stone.md",
+    "PESA.md",
+    "Exchange Orb.md",
+    "Energy.md",
+    "Upgrades.md",
+    "Tools.md",
     "Matter.md",
     "Energy Collectors.md",
-    "Various Stones.md",
     "Covalence Dust.md",
     "Constructor.md",
     "Home.md",
-    "Gem of Eternal Density.md",
     "Armor.md",
     "Alchemical Tome.md",
-    "Infinite Food.md",
     "Transmutation Table.md",
     "Furnaces.md",
     "Fuels.md",
-    "EMC.md",
     "Deconstructor.md",
     "API.md",
-    "Alchemical Chests.md",
-    "images/phil_transmutation.png",
-    "images/talisman.png",
-    "images/goed_after.png",
-    "images/goed_before.png",
-    "images/transmutation_table.png",
-    "images/tools.png",
-    "images/armor.png",
-    "images/various_stones.png",
-    "images/screenshot_20240219_143032.png",
-    "images/upgrades.png",
-    "2024-02-19.md",
-    "Exchange-Orb.md",
-    "PESA.md",
     "Untitled 1.canvas",
-    "Untitled.canvas",
-    "transmutation-thingi.png.md"
+    "Untitled.canvas"
   ]
 }
