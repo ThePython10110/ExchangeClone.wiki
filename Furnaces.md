@@ -4,8 +4,6 @@ The Dark Matter Furnace and Red Matter Furnace are upgraded furnaces with more f
 Also, fuel pauses its burning when the furnaces do not have items inside. This is technically a bug, but I like it and I'm going to leave it in.
 
 Dark and Red Matter Furnaces can be placed next to any [Energy Collector](Energy-Collectors) to fuel them.
-
-Interestingly, the Red Matter Furnace has the highest energy value of any stackable item (unless you have mods that add more).
 ![Screenshot](images/furnaces.png)
 ![Screenshot](images/dm_furnace_gui.png)
 ![Screenshot](images/rm_furnace_running.png)

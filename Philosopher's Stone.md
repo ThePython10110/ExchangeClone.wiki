@@ -1,10 +1,10 @@
 # Philosopher's Stone
-The Philosopher's Stone is the first ExchangeClone item you will craft, since nearly everything else requires it.
+The Philosopher's Stone is one of the first ExchangeClone items you will craft, since nearly everything else requires it.
 
 (Note: Aux1 is 'E' by default)
 
 ## Transmutation
-The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different modes that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center (if there is no pointed node, the center will be the node below the player's feet). The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on.
+The Philosopher's Stone allows you to transmute nearby nodes into other nodes by right-clicking or sneak-right-clicking (these are two different modes that do slightly different things). You can change the transmutation range by aux1-right-clicking to increase it or sneak-aux1-right-clicking to decrease it. Nodes will be transmuted in a cube with the pointed node as the center. The range is the radius of the cube, so if the range is 0, only the pointed node will be transmuted, if the range is 1, nodes will be transmuted in a 3x3x3 cube, 2 -> 5x5x5, and so on. Only nodes that match the pointed node will be transmuted, meaning if you click on cobblestone, only cobblestone will be transmuted.
 
 ### What can be transmuted?
 
@@ -14,31 +14,31 @@ The Philosopher's Stone allows you to transmute nearby nodes into other nodes by
 | --- | --- | --- |
 | Stone | Cobblestone | Dirt With Grass |
 | Cobblestone | Stone | Dirt With Grass |
-| Dirt With Grass | Sand | Cobblestone |
-| Dirt | Sand | Cobblestone |
+| Deepslate | Cobbled Deepslate | Podzol |
+| Cobbled Deepslate | Deepslate | Podzol |
 | Sand | Dirt With Grass | Cobblestone |
 | Red sand | Podzol | Cobblestone |
+| Dirt With Grass | Sand | Cobblestone |
+| Dirt | Sand | Cobblestone |
 | Podzol | Red Sand | Cobbled Deepslate |
-| Grass (not the block) | Dead bush |  |
 | Netherrack | Cobblestone | End Stone |
-| Gravel | Sandstone |  |
-| (Red) Sandstone | Gravel |  |
-| Pumpkin | Melon |  |
-| Melon | Pumpkin |  |
-| (River) Water source | Ice |  |
-| Lava source | Obsidian |  |
-| Dandelion/Poppy | Poppy/Dandelion |  |
-| Red/Brown Mushroom | Brown/Red Mushroom |  |
+| Sandstone | Gravel |  |
 | Glass | Sand |  |
 | Blackstone | Basalt |  |
 | Basalt | Blackstone |  |
-| Cobbled Deepslate | Deepslate | Podzol |
-| Deepslate | Cobbled Deepslate | Podzol |
-| Bedrock | Barrier |  |
-| Barrier | Bedrock |  |
 | End Stone | Netherrack |  |
 | Soul Sand | Soul Soil |  |
 | Soul Soil | Soul Sand |  |
+
+| Obsidian | Lava |  |
+| Ice | Water |  |
+
+| Grass (not the block) | Fern |  |
+| Pumpkin | Melon |  |
+| Melon | Pumpkin |  |
+| Dandelion/Poppy | Poppy/Dandelion |  |
+| Red/Brown Mushroom | Brown/Red Mushroom |  |
+
 | Crimson stuff | Warped stuff |  |
 | Warped stuff | Crimson stuff |  |
 | Stone ores | Deepslate ores |  |
@@ -52,7 +52,10 @@ Stone variants can be transmuted in alphabetical order (sneak reverses it):
 
 Logs and leaves can also be transmuted in alphabetical order (sneak reverses it):
 * Acacia
+* Azalea (leaves), Mineclonia only
+* Flowering azalea (leaves), Mineclonia only
 * Birch
+* Cherry
 * Dark Oak
 * Jungle
 * Mangrove
@@ -71,14 +74,15 @@ Logs and leaves can also be transmuted in alphabetical order (sneak reverses it)
 | Any kind of (Dry) Dirt | (Desert) Sand | (Desert) Cobblestone |
 | (Silver) Sand | Dirt With Grass | Cobblestone |
 | Desert Sand | Dry Dirt With Dry Grass | Desert Cobblestone |
-| Grass (not the block) | Dry Shrub |  |
 | Any kind of sandstone | Gravel |  |
 | Gravel | Sandstone |  |
-| (River) Water Source | Ice |  |
-| Lava Source | Obsidian |  |
+| Glass | Sand |  |
+
+| Ice | Water |  |
+| Obsidian | Lava |  |
+
 | Red/Brown Mushroom | Brown/Red Mushroom |  |
 | Dandelion/Rose | Rose/Dandelion |  |
-| Glass | Sand |  |
 
 Logs and leaves can be transmuted in alphabetical order (sneak reverses it):
 * Acacia
@@ -96,7 +100,7 @@ Bush stems/leaves are the same:
 
 </details>
 
-![Screenshot](images/philosophers_stone_transmutation.png)
+![Screenshot](images/phil_transmutation.png)
 
 ### Transmuting resources
 The Philosopher's Stone can also transmute resources by crafting. Just put the resources in the crafting area with the Philosopher's Stone. All recipes here are shapeless. The Philosopher's Stone should never be consumed by any crafting recipe (if it is, it's a bug).
@@ -125,23 +129,13 @@ The Philosopher's Stone can also transmute resources by crafting. Just put the r
 
 2 emeralds/mese crystals <-> 1 diamond
 
-2 diamonds <-> 1 ancient debris (MCL)
-
-1 netherite scrap -> 2 diamonds (MCL)
-
-1 diamond block -> 1 netherite ingot (MCL)
-
-1 netherite ingot -> 9 diamonds (MCL)
-
 6 redstone dust <-> 1 glowstone dust
 
 2 glowstone dust <-> 1 lapis lazuli (MCL)
 
 </details>
 
-![Screenshot](images/philosophers_stone_crafting.png)
-
 ## Other functions:
-Left clicking (aux1-left-clicking in MCL) opens an interface for repairing tools and armor with [Covalence Dust](Covalence-Dust).
+Left clicking (aux1-left-clicking in MCL) opens an interface for repairing tools and armor with [Covalence Dust](Covalence-Dust), see that page for more details.
 
-In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves). 
+In MineClone2/Mineclonia, left-clicking will open a 3x3 crafting grid, and sneak-left-clicking will open an enchanting interface (identical to an enchanting table with 8 bookshelves).

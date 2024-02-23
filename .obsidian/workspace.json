@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "fb6eb9840241215b",
+        "id": "a95677c152f55943",
         "type": "tabs",
         "children": [
           {
-            "id": "c8cd6061f5153c19",
+            "id": "cfe42bd582d60f1c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools.md",
+                "file": "EMC.md",
                 "mode": "source",
                 "source": false
               }
@@ -48,7 +48,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "orb",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -85,11 +85,11 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tools.md",
+                "file": "EMC.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tools.md",
+                "file": "EMC.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,11 +125,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tools.md"
+                "file": "EMC.md"
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -146,38 +147,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f169d537656ec0a6",
+  "active": "cfe42bd582d60f1c",
   "lastOpenFiles": [
-    "Philosopher's-Stone.md",
-    "images/infinite_food.png",
-    "images/everything_old.png.png",
-    "images/energy_calculation_time.png",
-    "images/covalence_dust.png",
-    "images/covalence_2.png",
-    "images/covalence_1.png",
-    "images/alchemical_chests.png",
-    "Covalence Dust.md",
-    "Alchemical Chests.md",
-    "PESA.md",
-    "Home.md",
-    "Energy.md",
     "Philosopher's Stone.md",
-    "API.md",
     "Upgrades.md",
+    "Tools.md",
+    "Talisman of Repair.md",
+    "Stars.md",
+    "Matter.md",
+    "Energy Collectors.md",
+    "Various Stones.md",
+    "Covalence Dust.md",
+    "Constructor.md",
+    "Home.md",
+    "Gem of Eternal Density.md",
+    "Armor.md",
+    "Alchemical Tome.md",
+    "Infinite Food.md",
+    "Transmutation Table.md",
     "Furnaces.md",
     "Fuels.md",
-    "Exchange Orb.md",
-    "Alchemical Tome.md",
-    "Energy Collectors.md",
-    "Exchange-Orb.md",
-    "Constructor.md",
-    "Matter.md",
-    "Armor.md",
+    "EMC.md",
     "Deconstructor.md",
-    "Tools.md",
-    "Transmutation Table.md",
-    "images/transmutation_table_tablet_tome.png",
-    "images/everything.png",
+    "API.md",
+    "Alchemical Chests.md",
+    "images/phil_transmutation.png",
+    "images/talisman.png",
+    "images/goed_after.png",
+    "images/goed_before.png",
+    "images/transmutation_table.png",
+    "images/tools.png",
+    "images/armor.png",
+    "images/various_stones.png",
+    "images/screenshot_20240219_143032.png",
+    "images/upgrades.png",
+    "2024-02-19.md",
+    "Exchange-Orb.md",
+    "PESA.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
     "transmutation-thingi.png.md"
   ]
 }
